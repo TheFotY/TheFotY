@@ -1,16 +1,14 @@
-## Hi there 👋
+### Languages:
+- C#
+- TypeScript/Javascript
+- Python
 
-<!--
-**TheFotY/TheFotY** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Tools & Infrastructure:
+- Git
+- Docker
+- MySQL
+- Node.js
+- Grafana / Prometheus 
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Interests:
+- Data analysis and monitoring
